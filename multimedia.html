@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumen</title>
+    <style>
+        .iframe-container{
+            margin: 50px 0;
+            border: 4px solid #ff4cf3;
+            border-radius:100px 0 8px;
+            overflow: hidden;
+            /* hidden sampingnya seolah2 tidak di tampilkan seperti melipat */
+            width: 600px;
+        }
+        .iframe-container iframe{
+            width: 100%;
+            height: 300px;
+            border: none;
+        }
+      
+    </style>
+</head>
+<body>
+<!-- src = source -->
+ <!-- alt = alternative text -->
+<img src="image/photo.jpg" alt="pohon kering di padang pasir" 
+width="auto"
+height="400"
+loading="lazy"
+
+style="max-width: 100%;height: 200px;"
+>
+
+<audio controls autoplay loop muted preload="auto">
+     <source src="audio/vidio.mp3"
+     type="audio/mpeg">
+     
+</audio>
+<audio controls
+     src="audio/vidio.mp3"
+     type="audio/mp3">
+     
+</audio>
+<div class="iframe-container">
+<iframe 
+     src="https://www.youtube.com/embed/qiy0yCfOp3U?si"frameborder="0"
+     width="600"
+     height="400"
+     >
+
+</iframe>
+</div>
+
+</body>
+</html>

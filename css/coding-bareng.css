@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* semantic tag, */
+.main-header{
+    display: flex;
+    justify-content: space-between;
+    background-color: skyblue;
+    padding: 15px 10px;
+}
+
+p{
+    font-style: italic;
+}
+/* ul{ 
+    text-decoration: underline;
+}*/
+
+/* unordered list */
+/* semua ul yg ada di bawah main-header
+diberi style yg sama */
+.main-header ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+/* hanya ul yg ada di bawah main-header
+secara langsung tanpa ada perantara.
+
+next bracket/ tanda panah */
+.main-header > ul{
+    list-style: disc;
+    gap: 40px;
+    
+}
+.main-header nav a {
+    color: whitesmoke;
+}
+.main-header div a {
+    color: red;
+}
+
+
+
+/* .main-container header,
+   .main-container section 
+     border: 1px solid blue; */
+.main-container section{
+    border: 1px solid blue;
+}
+.main-container header li{
+    color: purple;
+    font-weight: bold;
+}
+.main-container section li{
+    color: red;
+}
+
+/* nested property name*/
